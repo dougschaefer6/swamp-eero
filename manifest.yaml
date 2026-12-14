@@ -14,3 +14,7 @@ labels:
   - diagnostics
 models:
   - eero/network.ts
+
+# Resolve models, workflows and skills relative to this manifest (repo-root layout).
+paths:
+  base: manifest
